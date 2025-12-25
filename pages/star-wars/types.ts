@@ -7,4 +7,5 @@ export type Movie = {
 export type MovieDetails = Movie & {
   director: string;
   producer: string;
+  opening_crawl: string;
 };
